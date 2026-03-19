@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #faf6f0;
+  --color-espresso: #2c1810;
+  --color-mocha: #4a2c2a;
+  --color-caramel: #c4883a;
+  --color-latte: #d4a96a;
+  --color-foam: #f5ebe0;
+  --color-sage: #6b7f5e;
+
+  --font-display: "Georgia", serif;
+  --font-body: "system-ui", "-apple-system", "Segoe UI", "Roboto", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
